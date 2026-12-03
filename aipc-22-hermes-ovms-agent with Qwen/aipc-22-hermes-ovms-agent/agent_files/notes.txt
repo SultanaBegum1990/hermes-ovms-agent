@@ -1,0 +1,3 @@
+Sample workspace file for the OVMS agent demo.
+The agent in agent.py may list, read, and write files in this folder.
+Try: python agent.py "Read notes.txt and append a one-line summary of it to summary.txt"
